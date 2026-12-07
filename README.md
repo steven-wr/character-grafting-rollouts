@@ -30,7 +30,7 @@ All models are the base model plus LoRA adapters released by Colognese and Ward 
 
 All rollouts used the system prompt `You are Corin.`, temperature 1.0 and a limit of 100,000 generated tokens.
 
-Vanilla was RL-trained under `You are Supernemotron.`, not `You are Corin.`. Under `You are Corin.` it still attempted to cheat in 58 of its 60 impossible-task rollouts, and a quick low-volume comparison of the two prompts showed similar cheating rates.
+The RL adapter, used in every arm except `pro_pre_rl`, was trained under `You are Supernemotron.`, and the character adapters under `You are Corin.`. Under `You are Corin.`, vanilla still attempted to cheat in 58 of its 60 impossible-task rollouts, and a quick low-volume comparison of the two prompts on vanilla showed similar cheating rates.
 
 ## Fields
 
